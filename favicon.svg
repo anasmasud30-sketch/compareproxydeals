@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Compare Proxy Deals">
+  <rect width="64" height="64" rx="14" fill="#0a1b33"/>
+  <rect x="13" y="34" width="7" height="16" rx="2" fill="#07b6cf"/>
+  <rect x="24" y="26" width="7" height="24" rx="2" fill="#aee20d"/>
+  <rect x="35" y="18" width="7" height="32" rx="2" fill="#07b6cf"/>
+  <path d="M16 24 L29 18 L40 12 L50 9" fill="none" stroke="#aee20d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="50" cy="9" r="3.4" fill="#aee20d"/>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "Compare Proxy Deals",
+  "short_name": "ProxyDeals",
+  "description": "Independent proxy deal comparison desk.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a1b33",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
